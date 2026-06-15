@@ -1,0 +1,7 @@
+A006,Ucup,89.0
+A001,Rahmadi,100.0
+A002,Prabowo,90.0
+A003,Jokowi,82.0
+A004,Gibran,92.0
+A005,Mulyadi,90.0
+A007,Asep,90.0

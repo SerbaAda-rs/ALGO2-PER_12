@@ -1,0 +1,12 @@
+====== Laporan Nilai Mahasiswa ======
+------------------------------------
+
+NIM: A001 | Nilai: 90.0
+NIM: A002 | Nilai: 82.0
+NIM: A003 | Nilai: 82.0
+NIM: A004 | Nilai: 87.0
+NIM: A005 | Nilai: 98.0
+NIM: A007 | Nilai: 82.0
+NIM: A008 | Nilai: 90.0
+
+Rata-rata Nilai = 87.29
